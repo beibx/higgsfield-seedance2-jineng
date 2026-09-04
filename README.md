@@ -119,6 +119,16 @@ Claude (使用电影技能 with cinematic skill):
 
 素材引用 Reference materials: `@image1` `@video1` `@audio1`
 
+### 不用 Higgsfield 也能跑 Run without Higgsfield
+
+同一批提示词也可以直接走 REST API 跑同一个 Seedance 2.0 模型，适合没有订阅、要批量出片、
+或者想在脚本里跑的场景 —— 提示词一个字都不用改。
+The same prompts can also run against the same Seedance 2.0 model over a REST API — useful
+without a subscription, for batch output, or inside a script. No prompt rewriting needed.
+
+详见 See [docs/api-execution.md](docs/api-execution.md)（含参数对照、`size` 速查和实测踩坑清单
+— parameter mapping, `size` reference, and verified gotchas）。
+
 ---
 
 ## 📁 仓库结构 Repository Structure
